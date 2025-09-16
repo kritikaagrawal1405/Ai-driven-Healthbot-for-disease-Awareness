@@ -1,0 +1,5 @@
+replicaCount: 1
+image:
+  repository: ai-healthbot
+  tag: latest
+  pullPolicy: IfNotPresent

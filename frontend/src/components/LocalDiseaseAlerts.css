@@ -1,0 +1,295 @@
+.local-alerts {
+  margin-top: 20px;
+}
+
+.alerts-title {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.alerts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.alert-item {
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.alert-item:hover {
+  border-color: #3498db;
+  box-shadow: 0 4px 16px rgba(52, 152, 219, 0.15);
+  transform: translateY(-2px);
+}
+
+.alert-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.alert-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #2c3e50;
+  flex: 1;
+}
+
+/* Improved severity chips with better contrast */
+.health-status {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.health-status.low {
+  background-color: #d5f4e6;
+  color: #0d7633;
+  border: 1px solid #27ae60;
+}
+
+.health-status.medium {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #f39c12;
+}
+
+.health-status.high {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #e74c3c;
+}
+
+.alert-meta {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  color: #6c757d;
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  align-items: center;
+}
+
+.alert-meta span {
+  display: flex;
+  align-items: center;
+}
+
+.alert-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.alert-actions .btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.alert-actions .btn-outline {
+  background-color: transparent;
+  color: #3498db;
+  border-color: #3498db;
+}
+
+.alert-actions .btn-outline:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+.alert-actions .btn-primary {
+  background-color: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.alert-actions .btn-primary:hover {
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+
+/* Loading and error states */
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #6c757d;
+  font-size: 16px;
+}
+
+.error-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #e74c3c;
+  font-size: 16px;
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+  border-radius: 8px;
+}
+
+.no-alerts-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6c757d;
+}
+
+.no-alerts-state h3 {
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+/* Additional styles for enhanced alerts */
+.alerts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.metadata-info {
+  color: #6c757d;
+  font-size: 12px;
+}
+
+.alert-title-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.category-icon {
+  font-size: 18px;
+}
+
+.trend-icon {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.alert-description {
+  margin: 12px 0;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.alert-description p {
+  margin: 0;
+  color: #495057;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.symptoms-section, .prevention-section {
+  margin: 8px 0;
+  padding: 8px 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.symptoms-section {
+  border-left: 3px solid #e74c3c;
+}
+
+.prevention-section {
+  border-left: 3px solid #27ae60;
+}
+
+.symptoms-section strong, .prevention-section strong {
+  color: #2c3e50;
+}
+
+.data-sources {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e9ecef;
+  color: #6c757d;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.data-sources strong {
+  color: #495057;
+}
+
+/* Animation for loading */
+.loading-state span::after {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 8px;
+  border: 2px solid #3498db;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Hover effects for interactive elements */
+.category-icon:hover, .trend-icon:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+/* Enhanced mobile responsiveness */
+@media (max-width: 768px) {
+  .alerts-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .alert-title-section {
+    flex-wrap: wrap;
+  }
+  
+  .alert-description {
+    margin: 8px 0;
+    padding: 8px;
+  }
+  
+  .symptoms-section, .prevention-section {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+}
+
+

@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-healthbot
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ai-healthbot
+  template:
+    metadata:
+      labels:
+        app: ai-healthbot
+    spec:
+      containers:
+      - name: backend
+        image: ai-healthbot-backend:latest
+        ports:
+        - containerPort: 8000
